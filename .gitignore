@@ -1,0 +1,4 @@
+*.pt
+*.part
+.upload.cfg
+upload_*.log

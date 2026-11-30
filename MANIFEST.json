@@ -1,0 +1,115 @@
+{
+  "generated_at": "2026-11-20T10:27:32+0800",
+  "project": "AMA564 Assignment 2",
+  "root": "D:\\DL_A2",
+  "environment": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "torch": "2.9.1+cu130",
+    "cuda_build": "13.0",
+    "cudnn": 91200,
+    "gpu": "NVIDIA GeForce RTX 4070 SUPER",
+    "capability": [
+      8,
+      9
+    ],
+    "git_commit": "ef762906a5efb6251a673d32fd2e460a03db1f46",
+    "timestamp": "2026-11-20T02:35:19+0800"
+  },
+  "data": {
+    "tokenizer": "openai-community/gpt2",
+    "vocab_size": 50257,
+    "eos_token_id": 50256,
+    "seq_len": 512,
+    "doc_separator": "<|endoftext|>",
+    "train_tokens": 541469395,
+    "val_tokens": 4367876,
+    "test_tokens": 1101148,
+    "wikitext2_test_tokens": 286216,
+    "valid_docs": 27630,
+    "valid_docs_val": 22104,
+    "valid_docs_test": 5526,
+    "files": {
+      "train.bin": {
+        "bytes": 1082938790,
+        "sha256": "bc743594d2994a5b2a820d418ffe34a14617c9818b928228b58369cd4b267587"
+      },
+      "val.bin": {
+        "bytes": 8735752,
+        "sha256": "343c6d61fda81f7b1a365ed66bc02e262e654615396258e03cf4a560a127a44d"
+      },
+      "test.bin": {
+        "bytes": 2202296,
+        "sha256": "649e28aadaf7a152bf45dbc0795b138083cd16cbb18cb75e12681a50a75af51e"
+      },
+      "wikitext2_test.bin": {
+        "bytes": 572432,
+        "sha256": "c7c2158cfb726e1dd1ebd781ab74ecb7d124935f01975d156729b3abb08db234"
+      }
+    },
+    "raw": {
+      "train_bytes": 2227753162,
+      "valid_bytes": 22502601
+    },
+    "created_at": "2026-11-20T01:10:56+0800",
+    "notes": "TinyStories V2-GPT4 has no official test split; the official valid file is split by document in file order into 80% val / 20% test. The train file is used in full. No token-level random splitting."
+  },
+  "checkpoints": {
+    "baseline_1337": {
+      "path": "D:\\DL_A2\\runs\\baseline_1337\\ckpt_50m.pt",
+      "bytes": 1493476795,
+      "sha256": "a98b94417c38f330b4827634c14acf8cf5692354a492c4c16c01ec79fd4c9383"
+    },
+    "rope_1337": {
+      "path": "D:\\DL_A2\\runs\\rope_1337\\ckpt_50m.pt",
+      "bytes": 1484038387,
+      "sha256": "273b76759d2c37e7fb03783912e713abcb810147f73a0892bf2b49e854816ec5"
+    },
+    "baseline_1338": {
+      "path": "D:\\DL_A2\\runs\\baseline_1338\\ckpt_50m.pt",
+      "bytes": 1493476795,
+      "sha256": "41159ceb583f94a9af99a8261f565bc70120b23e1229757cb907376873df3f45"
+    },
+    "rope_1338": {
+      "path": "D:\\DL_A2\\runs\\rope_1338\\ckpt_50m.pt",
+      "bytes": 1484036787,
+      "sha256": "c9715df26526a7c651fe654bd00061d5d6cb6bd9cb7c694844fbc5d52bf84ff0"
+    },
+    "baseline_1339": {
+      "path": "D:\\DL_A2\\runs\\baseline_1339\\ckpt_50m.pt",
+      "bytes": 1493475131,
+      "sha256": "acdae643948cbab12e6a4e7f041664284f9c26bd540c4f7883128187a6cb5b68"
+    },
+    "rope_1339": {
+      "path": "D:\\DL_A2\\runs\\rope_1339\\ckpt_50m.pt",
+      "bytes": 1484036787,
+      "sha256": "97479721edd6a1c9674c2fd2b1c99227c918d4d1f2ca6cb838d2f1426584f7bd"
+    },
+    "nope_1337": {
+      "path": "D:\\DL_A2\\runs\\nope_1337\\ckpt_50m.pt",
+      "bytes": 1484036787,
+      "sha256": "0e5fc8c6641670c65813d3afc237f4ba64f377fdd034de57a69e00d56f394000"
+    }
+  },
+  "data_files": {
+    "train.bin": {
+      "path": "D:\\DL_A2\\data\\train.bin",
+      "bytes": 1082938790,
+      "sha256": "bc743594d2994a5b2a820d418ffe34a14617c9818b928228b58369cd4b267587"
+    },
+    "val.bin": {
+      "path": "D:\\DL_A2\\data\\val.bin",
+      "bytes": 8735752,
+      "sha256": "343c6d61fda81f7b1a365ed66bc02e262e654615396258e03cf4a560a127a44d"
+    },
+    "test.bin": {
+      "path": "D:\\DL_A2\\data\\test.bin",
+      "bytes": 2202296,
+      "sha256": "649e28aadaf7a152bf45dbc0795b138083cd16cbb18cb75e12681a50a75af51e"
+    },
+    "wikitext2_test.bin": {
+      "path": "D:\\DL_A2\\data\\wikitext2_test.bin",
+      "bytes": 572432,
+      "sha256": "c7c2158cfb726e1dd1ebd781ab74ecb7d124935f01975d156729b3abb08db234"
+    }
+  }
+}
